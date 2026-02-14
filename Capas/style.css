@@ -1,0 +1,92 @@
+/**/
+/*Da el color de fondo de  la pagina
+el tipo de letra 
+tamaño  y posisionamiento de  los cuadritos o items*/
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #8db7f7c3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+/*Aquí se le da el color al contenedor 
+el tamaño en pixeles 
+la sombra del mismo 
+y las esquinas redondas */
+
+.container{
+    background-color:#27d3e66d;
+    padding: 2rem;
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px 0 rgba(0,0,0,0.1);
+}
+/* asignamos colores al 
+titulo y el subtitulo */
+h1{
+    color: #1b1b1b;
+    margin-bottom: 1.5rem;
+    
+}
+h2 {
+    color:black;
+    margin-bottom: 1.5 rem;
+}
+
+/*Asignamos  el ancho del area para el contenido del elemento
+generamos el espacio entre el contenido y su borde en pixeles
+creamos espacio fuera del borde de un elemento swparandolos de otros
+damos color a los bordes
+forma redonda al borde*/
+input{
+    width:100%;
+    padding: 10px;
+    margin:10px 0;
+    border: 1px solid #4ed797;
+    border-radius:6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+input:focus{
+    border-color:#4ed797;
+    border-radius:6px;
+    outline:none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.2);
+
+}
+/*Asignamos el ancho del botón
+el espacio del botón
+el color del botón 
+la forma de sus bordes 
+el puntero sobre el botón
+el tiempo de la transición
+y definimos el espacio externo  separandolo del borde*/
+button{
+    width:100%;
+    padding: 12px;
+    background-color: rgba(22, 28, 181, 0.891);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+/*Se da el color a la trancisión del botón*/
+button:hover{
+    background-color: rgb(6, 57, 118);
+}
+/*Se define el epacio y la separacion al borde
+el tipo  de grosor de las letras del resultado
+el tamaño de la letra del resultado
+el color de la letra para el resultado
+y la posición donde se mostrará el texto*/
+#resultado{
+    margin-top: 20;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #850174;
+    text-align: center;
+}
